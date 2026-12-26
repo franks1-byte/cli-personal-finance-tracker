@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.env
+*.db
+*.sqlite3
+*.eml
+uploads/
+index_store/
+.DS_Store
+*.log
+finance_data.json
+test_tmp.json

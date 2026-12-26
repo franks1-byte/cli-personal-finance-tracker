@@ -1,0 +1,2 @@
+# Zero runtime dependencies! Uses Python 3.10+ standard library only:
+# json, csv, datetime, decimal, argparse, pathlib, dataclasses, logging, unittest
